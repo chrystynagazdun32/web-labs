@@ -1,0 +1,120 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b1329;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-page {
+  padding: 32px 48px;
+  width: 100%;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+.home-hero {
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.home-hero h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #fff;
+}
+
+.home-hero p {
+  color: #94a3b8;
+  font-size: 15px;
+  margin: 0;
+}
+
+.home-section-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 24px 0;
+  color: #fff;
+}
+
+.home-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.home-card {
+  background-color: #111a2e;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 1 0;
+  min-width: 210px;
+  box-sizing: border-box;
+}
+
+.home-card-title {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.home-card-specs {
+  color: #38bdf8;
+  font-size: 13px;
+  margin: 0 0 14px 0;
+  line-height: 1.4;
+}
+
+.home-card-desc {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.home-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.home-card-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.home-btn-wrapper {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.home-extra-info {
+  background-color: #111a2e;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 20px 24px;
+  max-width: 720px;
+  margin: 24px auto 0 auto;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.home-extra-info h3 {
+  margin: 0 0 8px 0;
+  color: #38bdf8;
+}
+
+.home-extra-info p {
+  margin: 0;
+  line-height: 1.5;
+}

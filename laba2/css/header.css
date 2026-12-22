@@ -1,0 +1,64 @@
+.header {
+  padding: 35px 0;
+  position: relative;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #0B132A;
+}
+
+.logo__img {
+  width: 35px;
+  height: auto;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav__list {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: #4F5665;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.nav__link:hover {
+  color: #F53838;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.auth__signin {
+  text-decoration: none;
+  color: #0B132A;
+  font-weight: 500;
+}
+
+.burger-checkbox,
+.burger-icon {
+  display: none;
+}

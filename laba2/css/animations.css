@@ -1,0 +1,43 @@
+@keyframes floatAnimation {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.floating-illustration {
+  animation: floatAnimation 4s ease-in-out infinite;
+}
+
+.animated-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 20px 35px rgba(245, 56, 56, 0.5);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(230, 20, 20, 0.08);
+}
+
+.social-circle {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-circle:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 25px rgba(245, 56, 56, 0.2);
+}
+
+.subscribe-card__button {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subscribe-card__button:hover {
+  transform: translateY(-4px) scale(1.03); 
+  box-shadow: 0 25px 40px rgba(245, 56, 56, 0.55); 
+}

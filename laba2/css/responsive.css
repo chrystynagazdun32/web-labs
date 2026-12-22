@@ -1,0 +1,119 @@
+@media (max-width: 992px) {
+  .hero__container,
+  .features__container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .features__container {
+    flex-direction: column-reverse; 
+  }
+
+  .features__list {
+    display: inline-block;
+    text-align: left;
+  }
+
+  .testimonials__cards {
+    flex-direction: column;
+  }
+
+  .subscribe-card {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 0;
+  }
+
+  .burger-icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  .burger-icon span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #0B132A;
+    border-radius: 3px;
+    transition: 0.3s ease;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #FFFFFF;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .burger-checkbox:checked ~ .nav {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+  }
+
+  .burger-checkbox:checked + .burger-icon span:nth-child(1) {
+    transform: translateY(8.5px) rotate(45deg);
+  }
+  .burger-checkbox:checked + .burger-icon span:nth-child(2) {
+    opacity: 0;
+  }
+  .burger-checkbox:checked + .burger-icon span:nth-child(3) {
+    transform: translateY(-8.5px) rotate(-45deg);
+  }
+
+  .footer__bottom {
+    flex-direction: column-reverse;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero__title {
+    font-size: 32px;
+  }
+
+  .features__title,
+  .section-header__title {
+    font-size: 26px;
+  }
+
+  .subscribe-card__title {
+    font-size: 22px;
+  }
+
+  .button--primary {
+    padding: 14px 40px;
+    width: 100%;
+  }
+
+  .subscribe-card {
+    padding: 25px 15px;
+  }
+}

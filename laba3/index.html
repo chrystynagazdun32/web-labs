@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Автопарк – Лабораторна 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>Автопарк (Cars Manager)</h1>
+    </header>
+
+    <section class="controls">
+      <div class="control-group">
+        <input type="text" id="search-input" placeholder="Пошук за маркою чи описом...">
+      </div>
+
+      <div class="control-group">
+        <label for="sort-select">Сортувати:</label>
+        <select id="sort-select">
+          <option value="default">За замовчуванням</option>
+          <option value="price-asc">Ціна (від дешевих)</option>
+          <option value="price-desc">Ціна (від дорогих)</option>
+          <option value="speed-desc">Макс. швидкість (спадання)</option>
+          <option value="power-desc">Потужність (спадання)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <button id="calc-total-btn" class="btn btn-secondary">Порахувати суму цін</button>
+      </div>
+    </section>
+
+    <div id="total-summary" class="total-summary hidden">
+      Загальна вартість відфільтрованих автомобілів: <strong id="total-price-value">0</strong> $
+    </div>
+
+    <main id="cards-container" class="cards-grid"></main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

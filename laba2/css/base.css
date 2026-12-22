@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rubik', sans-serif;
+  color: #4F5665;
+  background-color: #FFFFFF;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.button {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+.button--primary {
+  background-color: #F53838;
+  color: #FFFFFF;
+  padding: 17px 75px;
+}
+
+.button--shadow {
+  box-shadow: 0 16px 30px rgba(245, 56, 56, 0.35);
+}
+
+.button--outline {
+  border: 1px solid #F53838;
+  color: #F53838;
+  padding: 13px 45px;
+  border-radius: 50px;
+  font-weight: 500;
+}
